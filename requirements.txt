@@ -1,0 +1,4 @@
+# No third-party dependencies — the warehouse runs on the Python 3.11+
+# standard library only (sqlite3, csv, json, random).
+# Apache Airflow is optional and only needed to run dags/warehouse_dag.py
+# under a real scheduler:  pip install apache-airflow
