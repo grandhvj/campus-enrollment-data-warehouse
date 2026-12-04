@@ -1,0 +1,29 @@
+{
+  "students": 1400,
+  "courses": 220,
+  "terms": 6,
+  "enrollments": 12363,
+  "avg_grade_points": 3.086,
+  "completion_rate": 0.9596,
+  "total_credits": 38735,
+  "busiest_term": "Spring 2025",
+  "quality": {
+    "fact_rows": 12363,
+    "null_keys": 0,
+    "duplicate_enrollment_ids": 0,
+    "orphan_student_keys": 0,
+    "orphan_course_keys": 0,
+    "orphan_term_keys": 0,
+    "grade_out_of_range": 0,
+    "bad_credits": 0,
+    "bad_capacity": 0,
+    "passed": true,
+    "failures": {}
+  },
+  "query_row_counts": {
+    "enrollment_trends": 6,
+    "demand_by_department": 8,
+    "cohort_retention": 4,
+    "course_fill_rate": 25
+  }
+}
